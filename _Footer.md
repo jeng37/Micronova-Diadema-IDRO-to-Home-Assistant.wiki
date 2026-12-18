@@ -1,0 +1,1 @@
+Micronova Diadema IDRO → Home Assistant · ESP32 · ESPHome · Tasmota · [GitHub](https://github.com/jeng37/Micronova-Diadema-IDRO-to-Home-Assistant) · ☕ [Buy me a coffee](https://buymeacoffee.com/jeng37)
