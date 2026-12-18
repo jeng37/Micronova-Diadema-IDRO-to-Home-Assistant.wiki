@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="440" viewBox="0 0 860 440" font-family="DejaVu Sans, Arial, sans-serif">
+  <rect width="860" height="440" fill="#1b1d22"/>
+  <text x="430" y="34" fill="#e8b84b" font-size="21" font-weight="bold" text-anchor="middle">VL53L0X · Pellet-Füllstand / Pellet level</text>
+  <text x="430" y="58" fill="#9aa0a6" font-size="13" text-anchor="middle">I²C 50 kHz · Adresse 0x29 · ESP32 (Wemos D1 mini 32)</text>
+
+  <!-- ESP32 -->
+  <rect x="70" y="100" width="230" height="250" rx="10" fill="#23262d" stroke="#3b7ddd" stroke-width="2"/>
+  <text x="185" y="128" fill="#e6e6e6" font-size="16" font-weight="bold" text-anchor="middle">ESP32</text>
+  <text x="185" y="147" fill="#9aa0a6" font-size="12" text-anchor="middle">Wemos D1 mini 32</text>
+  <g font-size="14" fill="#e6e6e6" text-anchor="end">
+    <text x="288" y="188">3V3</text>
+    <text x="288" y="228">GND</text>
+    <text x="288" y="268">GPIO19</text>
+    <text x="288" y="308">GPIO23</text>
+  </g>
+
+  <!-- VL53L0X -->
+  <rect x="560" y="100" width="230" height="290" rx="10" fill="#23262d" stroke="#e8b84b" stroke-width="2"/>
+  <text x="675" y="128" fill="#e6e6e6" font-size="16" font-weight="bold" text-anchor="middle">VL53L0X</text>
+  <text x="675" y="147" fill="#9aa0a6" font-size="12" text-anchor="middle">ToF-Lasersensor</text>
+  <g font-size="14" fill="#e6e6e6" text-anchor="start">
+    <text x="572" y="188">VIN / VCC</text>
+    <text x="572" y="228">GND</text>
+    <text x="572" y="268">SDA</text>
+    <text x="572" y="308">SCL</text>
+    <text x="572" y="348" fill="#6b7076">XSHUT · INT  (frei / free)</text>
+  </g>
+
+  <!-- wires -->
+  <g stroke-width="3" fill="none">
+    <path d="M300 183 H560" stroke="#e05555"/>
+    <path d="M300 223 H560" stroke="#8a8f98"/>
+    <path d="M300 263 H560" stroke="#4fae57"/>
+    <path d="M300 303 H560" stroke="#3b7ddd"/>
+  </g>
+  <g font-size="12" fill="#c9ccd1" text-anchor="middle">
+    <text x="430" y="177">3V3</text>
+    <text x="430" y="217">GND</text>
+    <text x="430" y="257">SDA</text>
+    <text x="430" y="297">SCL</text>
+  </g>
+  <text x="430" y="420" fill="#6b7076" font-size="12" text-anchor="middle">GPIO22/GPIO26 sind für den Micronova-UART belegt · reserved for the Micronova UART</text>
+</svg>

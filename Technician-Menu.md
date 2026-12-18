@@ -1,6 +1,6 @@
 # 🔧 Technikermenü · Technician menu
 
-![ESPHome web UI mit Live-Debug-Log](https://github.com/jeng37/Micronova-Diadema-IDRO-to-Home-Assistant/raw/main/docs/web-ui-log.png)
+![Technikermenü – Kopf, A0/UART, Status & Schreibvoraussetzungen](https://raw.githubusercontent.com/wiki/jeng37/Micronova-Diadema-IDRO-to-Home-Assistant/img/techniker-1-kopf.png)
 
 ## 🇩🇪 Deutsch
 
@@ -9,6 +9,8 @@ Das **🔧 TECHNIKERMENÜ** im Web-UI bildet die komplette Menüstruktur aus dem
 **Lesen**
 - Jedes RAM/EEPROM-Byte live, voller 512-Register-Scan, EEPROM-Refresh (~30 s) – auch im Betrieb.
 - RAM- und EEPROM-Scan **getrennt** auslösbar, Ergebnis im Copy/Paste-Popup.
+
+![Menüparameter – bestätigte Parameter, VERÄNDERT/ORIGINAL](https://raw.githubusercontent.com/wiki/jeng37/Micronova-Diadema-IDRO-to-Home-Assistant/img/techniker-2-parameter.png)
 
 **Schreiben (nur EEPROM, mit Absicherungen)**
 - Schreibfreigabe-Schalter am ESP (nach 10 min automatisch AUS), EEPROM-Backup Pflicht.
@@ -19,6 +21,8 @@ Das **🔧 TECHNIKERMENÜ** im Web-UI bildet die komplette Menüstruktur aus dem
 **Zuordnungs-Assistent:** Einen Wert am Display ändern → Rescan → die geänderte EEPROM-Adresse erscheint → zuordnen.
 
 **Backups:** ORIGINAL (einmalig, schreibgeschützt) + AKTUELL (automatisch), Verlauf, „Alles auf Original zurückspielen".
+
+![Backups, Ofen-Dump & Firmware, Registerscan](https://raw.githubusercontent.com/wiki/jeng37/Micronova-Diadema-IDRO-to-Home-Assistant/img/techniker-3-scan.png)
 
 ---
 
