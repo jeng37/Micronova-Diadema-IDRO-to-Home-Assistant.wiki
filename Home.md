@@ -1,5 +1,9 @@
 # 🔥 Micronova Diadema IDRO → Home Assistant
 
+<p align="center">
+  <img src="https://github.com/jeng37/Micronova-Diadema-IDRO-to-Home-Assistant/raw/main/docs/Diadema_IDRO.png" alt="Extraflame / La Nordica Diadema IDRO" width="420">
+</p>
+
 ![ESPHome web UI](https://github.com/jeng37/Micronova-Diadema-IDRO-to-Home-Assistant/raw/main/docs/web-ui.png)
 
 ## 🇩🇪 Deutsch
