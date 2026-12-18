@@ -1,6 +1,6 @@
 # 🔧 Technikermenü · Technician menu
 
-![Technikermenü – Kopf, A0/UART, Status & Schreibvoraussetzungen](https://raw.githubusercontent.com/wiki/jeng37/Micronova-Diadema-IDRO-to-Home-Assistant/img/techniker-1-kopf.png)
+[![Technikermenü – Kopf, A0/UART, Status & Schreibvoraussetzungen](https://raw.githubusercontent.com/wiki/jeng37/Micronova-Diadema-IDRO-to-Home-Assistant/img/techniker-1-kopf.png)](https://raw.githubusercontent.com/wiki/jeng37/Micronova-Diadema-IDRO-to-Home-Assistant/img/techniker-1-kopf.png)
 
 ## 🇩🇪 Deutsch
 
@@ -10,7 +10,7 @@ Das **🔧 TECHNIKERMENÜ** im Web-UI bildet die komplette Menüstruktur aus dem
 - Jedes RAM/EEPROM-Byte live, voller 512-Register-Scan, EEPROM-Refresh (~30 s) – auch im Betrieb.
 - RAM- und EEPROM-Scan **getrennt** auslösbar, Ergebnis im Copy/Paste-Popup.
 
-![Menüparameter – bestätigte Parameter, VERÄNDERT/ORIGINAL](https://raw.githubusercontent.com/wiki/jeng37/Micronova-Diadema-IDRO-to-Home-Assistant/img/techniker-2-parameter.png)
+[![Menüparameter – bestätigte Parameter, VERÄNDERT/ORIGINAL](https://raw.githubusercontent.com/wiki/jeng37/Micronova-Diadema-IDRO-to-Home-Assistant/img/techniker-2-parameter.png)](https://raw.githubusercontent.com/wiki/jeng37/Micronova-Diadema-IDRO-to-Home-Assistant/img/techniker-2-parameter.png)
 
 **Schreiben (nur EEPROM, mit Absicherungen)**
 - Schreibfreigabe-Schalter am ESP (nach 10 min automatisch AUS), EEPROM-Backup Pflicht.
@@ -22,7 +22,7 @@ Das **🔧 TECHNIKERMENÜ** im Web-UI bildet die komplette Menüstruktur aus dem
 
 **Backups:** ORIGINAL (einmalig, schreibgeschützt) + AKTUELL (automatisch), Verlauf, „Alles auf Original zurückspielen".
 
-![Backups, Ofen-Dump & Firmware, Registerscan](https://raw.githubusercontent.com/wiki/jeng37/Micronova-Diadema-IDRO-to-Home-Assistant/img/techniker-3-scan.png)
+[![Backups, Ofen-Dump & Firmware, Registerscan](https://raw.githubusercontent.com/wiki/jeng37/Micronova-Diadema-IDRO-to-Home-Assistant/img/techniker-3-scan.png)](https://raw.githubusercontent.com/wiki/jeng37/Micronova-Diadema-IDRO-to-Home-Assistant/img/techniker-3-scan.png)
 
 ---
 
