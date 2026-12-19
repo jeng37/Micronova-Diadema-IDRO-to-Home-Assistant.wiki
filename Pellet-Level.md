@@ -1,8 +1,6 @@
 # 📏 Pellet-Füllstand · Pellet level (VL53L0X Laser)
 
-## 🇩🇪 Deutsch
-
-Der Pellet-Füllstand wird mit einem **VL53L0X-Laser** gemessen (Time-of-Flight). Der Sensor hängt an einem Neodym-Magneten unter den Gitterstäben mit freier Sicht nach unten.
+🇬🇧 **English** · [🇩🇪 Deutsch](Pellet-Level-DE)
 
 ### 🔌 Schaltung · Verkabelung
 
@@ -39,7 +37,6 @@ Kalibriert am realen Behälter (15.12.2026), zwischen den Stützpunkten linear i
 
 ---
 
-## 🇬🇧 English
 
 The pellet level is measured with a **VL53L0X laser** (time-of-flight). The sensor hangs on a neodymium magnet under the grate bars with a clear view downwards.
 

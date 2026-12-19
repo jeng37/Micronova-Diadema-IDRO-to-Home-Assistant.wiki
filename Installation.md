@@ -1,5 +1,7 @@
 # ⚙️ Installation
 
+🇬🇧 **English** · [🇩🇪 Deutsch](Installation-DE)
+
 **Verzeichnis-Aufbau · Directory layout** — in `/config/esphome/` bleiben nur die zwei Geräte-YAMLs im Root, alles andere liegt in `packages/`:
 
 ```
@@ -16,21 +18,6 @@
 └── micronova_backup_ha.yaml · puffer_pumpe_helper.yaml
 ```
 
-## 🇩🇪 Deutsch
-
-**ESPHome (ESP32 + ESP8266-LDR)**
-1. Inhalt von `esphome-v14/` nach `/config/esphome/` kopieren (Aufbau wie oben, inkl. `components/` und `packages/`).
-2. `secrets.yaml` aus `esphome-v14/secrets.yaml.example` erstellen und ausfüllen (WLAN, OTA, MQTT …).
-3. In ESPHome kompilieren/flashen: `micronova-esp32.yaml` (Ofen) **und** `ladepumpe.yaml` (ESP8266, LDR-Pumpenerkennung).
-
-**THR316D (Tasmota)**
-4. Befehle aus `puffer-thr316d/tasmota_console_setup.txt` in die Tasmota-Konsole.
-
-**Home Assistant**
-5. Dashboard `homeassistant/dashboards/heizungs-steuerung.yaml` übernehmen, Helfer `homeassistant/puffer_pumpe_helper.yaml` nach `/config/packages/` legen.
-
-**Buderus (optional):** separat die Firmware [dewenni/ESP_Buderus_KM271](https://github.com/dewenni/ESP_Buderus_KM271) einrichten.
-
 ### 💾 EEPROM-Backups in Home Assistant
 
 `micronova_backup_ha.yaml` ist ein **HA-Package** (`shell_command` + `command_line`), **kein** ESPHome-Package. Es sichert das Ofen-EEPROM nach `/config/esphome/micronova_backup/` und spielt es dem ESP beim Booten wieder ein.
@@ -43,7 +30,6 @@
 
 ---
 
-## 🇬🇧 English
 
 **ESPHome (ESP32 + ESP8266 LDR)**
 1. Copy `esphome-v14/` into `/config/esphome/` (layout as above, incl. `components/` and `packages/`).
