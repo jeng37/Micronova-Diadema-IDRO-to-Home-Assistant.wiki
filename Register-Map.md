@@ -36,8 +36,38 @@ Confirmed registers of the **Diadema IDRO**. Addresses differ on other models �
 
 **Protocol:** 1200 baud 8N2, read `0x00` (RAM) / `0x20` (EEPROM), write `0x80` (RAM) / `0xA0` (EEPROM), checksum = (location + address + value) & 0xFF.
 
-**Modulation:** `0x21` = 4 for both *Working* AND *Modulation*. Detected via **water ≥ setpoint AND power level ≥ 2** (at level 1 the stove is already at minimum → stays "Working").
-
 See also [OpenXtraflame](https://github.com/Isno-Open/OpenXtraflame/blob/main/docs/REGISTRES.md).
+
+---
+
+## ⚙️ Modulation & H-OFF
+
+### 🇩🇪 Deutsch
+
+**Handbuch:** Nähert sich die Wassertemperatur dem Sollwert, beginnt der Kessel zu **modulieren** und erreicht automatisch die **minimale Leistungsstufe**. Überschreitet die Temperatur den Sollwert, schaltet er automatisch ab und meldet **H-OFF**; er schaltet automatisch wieder ein, sobald die Temperatur unter den Sollwert sinkt.
+
+**Erkennung im Projekt:**
+
+| Bedingung | Anzeige |
+|---|---|
+| `RAM 0x21 = 4` + Wasser ≥ Soll + Leistungsstufe (`0x85`) ≥ 2 | **MODULATION** |
+| `RAM 0x21 = 4` + Stufe 1 (Minimum) | **Working** |
+| `RAM 0x21 = 7` | **H-OFF / Standby** |
+
+`0x21 = 4` gilt für *Working* **und** *Modulation* (kein eigener Wert). Auf Stufe 1 kann der Ofen nicht weiter modulieren → Anzeige wieder „Working". **H-OFF** kommt erst bei **Soll + Delta T OFF** (wahrscheinlich PG14 / EEPROM `0x0E`) – deshalb bei Wasser 66 / Soll 65 noch MODULATION statt H-OFF.
+
+### 🇬🇧 English
+
+**Manual:** As the water temperature approaches the setpoint, the boiler starts to **modulate** and automatically reaches the **minimum power level**. When the temperature exceeds the setpoint it switches off automatically and reports **H-OFF**; it switches back on automatically once the temperature drops below the setpoint.
+
+**Detection in this project:**
+
+| Condition | Display |
+|---|---|
+| `RAM 0x21 = 4` + water ≥ setpoint + power level (`0x85`) ≥ 2 | **MODULATION** |
+| `RAM 0x21 = 4` + level 1 (minimum) | **Working** |
+| `RAM 0x21 = 7` | **H-OFF / Standby** |
+
+`0x21 = 4` means both *Working* **and** *Modulation* (no separate value). At level 1 the stove cannot modulate further → display shows "Working" again. **H-OFF** only triggers at **setpoint + Delta T OFF** (likely PG14 / EEPROM `0x0E`) – that is why water 66 / setpoint 65 still showed MODULATION, not H-OFF yet.
 
 👉 **Vollständige Hex-Tabelle mit Formeln und allen Technikerparametern: [Hex-Adress-Tabelle · Hex table](Hex-Address-Translation)**
