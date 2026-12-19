@@ -20,8 +20,8 @@
 
 
 **ESPHome (ESP32 + ESP8266-LDR)**
-1. Inhalt von `esphome-v14/` nach `/config/esphome/` kopieren (Aufbau wie oben, inkl. `components/` und `packages/`).
-2. `secrets.yaml` aus `esphome-v14/secrets.yaml.example` erstellen und ausfüllen (WLAN, OTA, MQTT …).
+1. Inhalt von `esphome-v15/` nach `/config/esphome/` kopieren (Aufbau wie oben, inkl. `components/` und `packages/`).
+2. `secrets.yaml` aus `esphome-v15/secrets.yaml.example` erstellen und ausfüllen (WLAN, OTA, MQTT …).
 3. In ESPHome kompilieren/flashen: `micronova-esp32.yaml` (Ofen) **und** `ladepumpe.yaml` (ESP8266, LDR-Pumpenerkennung).
 
 **THR316D (Tasmota)**
