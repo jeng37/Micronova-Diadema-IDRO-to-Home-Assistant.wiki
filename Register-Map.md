@@ -39,3 +39,5 @@ Confirmed registers of the **Diadema IDRO**. Addresses differ on other models �
 **Modulation:** `0x21` = 4 for both *Working* AND *Modulation*. Detected via **water ≥ setpoint AND power level ≥ 2** (at level 1 the stove is already at minimum → stays "Working").
 
 See also [OpenXtraflame](https://github.com/Isno-Open/OpenXtraflame/blob/main/docs/REGISTRES.md).
+
+👉 **Vollständige Hex-Tabelle mit Formeln und allen Technikerparametern: [Hex-Adress-Tabelle · Hex table](Hex-Address-Translation)**
