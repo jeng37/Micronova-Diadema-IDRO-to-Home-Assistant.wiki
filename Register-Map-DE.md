@@ -26,10 +26,10 @@ See also [OpenXtraflame](https://github.com/Isno-Open/OpenXtraflame/blob/main/do
 
 | Bedingung | Anzeige |
 |---|---|
-| `RAM 0x21 = 4` + Wasser ≥ Soll + Leistungsstufe (`0x85`) ≥ 2 | **MODULATION** |
+| `RAM 0x21 = 4` + Wasser **>** Soll + Leistungsstufe (`0x85`) ≥ 2 | **MODULATION** |
 | `RAM 0x21 = 4` + Stufe 1 (Minimum) | **Working** |
 | `RAM 0x21 = 7` | **H-OFF / Standby** |
 
-`0x21 = 4` gilt für *Working* **und** *Modulation* (kein eigener Wert). Auf Stufe 1 kann der Ofen nicht weiter modulieren → Anzeige wieder „Working". **H-OFF** kommt erst bei **Soll + Delta T OFF** (wahrscheinlich PG14 / EEPROM `0x0E`) – deshalb bei Wasser 66 / Soll 65 noch MODULATION statt H-OFF.
+`0x21 = 4` gilt für *Working* **und** *Modulation* (kein eigener Wert). Moduliert wird erst bei Wasser **echt über** Soll — bei Wasser = Soll bleibt „Working" (belegt 19.12.: Soll 65 / Wasser 65,0 → Working, 65,5 → Modulation). Auf Stufe 1 kann der Ofen nicht weiter modulieren → „Working". **H-OFF** kommt erst bei **Soll + Delta T OFF** (wahrscheinlich PG14 / EEPROM `0x0E`) – deshalb bei Wasser 66 / Soll 65 noch MODULATION statt H-OFF.
 
 👉 **Vollständige Hex-Tabelle mit Formeln und allen Technikerparametern: [Hex-Adress-Tabelle · Hex table](Hex-Address-Translation)**

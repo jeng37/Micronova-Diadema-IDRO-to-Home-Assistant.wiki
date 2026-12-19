@@ -26,10 +26,10 @@ See also [OpenXtraflame](https://github.com/Isno-Open/OpenXtraflame/blob/main/do
 
 | Condition | Display |
 |---|---|
-| `RAM 0x21 = 4` + water ≥ setpoint + power level (`0x85`) ≥ 2 | **MODULATION** |
+| `RAM 0x21 = 4` + water **>** setpoint + power level (`0x85`) ≥ 2 | **MODULATION** |
 | `RAM 0x21 = 4` + level 1 (minimum) | **Working** |
 | `RAM 0x21 = 7` | **H-OFF / Standby** |
 
-`0x21 = 4` means both *Working* **and** *Modulation* (no separate value). At level 1 the stove cannot modulate further → display shows "Working" again. **H-OFF** only triggers at **setpoint + Delta T OFF** (likely PG14 / EEPROM `0x0E`) – that is why water 66 / setpoint 65 still showed MODULATION, not H-OFF yet.
+`0x21 = 4` means both *Working* **and** *Modulation* (no separate value). Modulation needs water **strictly above** setpoint — at water = setpoint it stays Working (confirmed 19 Dec: 65/65.0 → Working, 65/65.5 → Modulation). At level 1 the stove cannot modulate further → "Working". **H-OFF** only triggers at **setpoint + Delta T OFF** (likely PG14 / EEPROM `0x0E`) – that is why water 66 / setpoint 65 still showed MODULATION, not H-OFF yet.
 
 👉 **Vollständige Hex-Tabelle mit Formeln und allen Technikerparametern: [Hex-Adress-Tabelle · Hex table](Hex-Address-Translation)**

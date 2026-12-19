@@ -92,9 +92,9 @@ Not mapped yet / noch keine Adresse: **PF00–PF20** (factory), **PC00–PC03**
 (**also Modulation**) · `5` Brazier cleaning · `6` Final cleaning ·
 `7` H-OFF / Standby · `8–10` Alarm.
 
-**Modulation** (no own value): `RAM 0x21 == 4` **and** water ≥ setpoint **and**
-power level (`0x85`) ≥ 2. At level 1 the stove is already at minimum → display
-stays "Working".
+**Modulation** (no own value): `RAM 0x21 == 4` **and** water **>** setpoint (strictly
+above) **and** power level (`0x85`) ≥ 2. At water = setpoint it stays "Working";
+at level 1 the stove is already at minimum → "Working".
 
 **BCD** (clock `0x20:F9/FA`): decimal = (byte>>4)*10 + (byte&0x0F).
 
